@@ -1,0 +1,17 @@
+@media (max-width:1024px) {
+     .banall{
+        display: none;
+     }
+}
+
+@media (max-width: 640px) {
+   .textmaindiv{
+    padding-top: 200px;
+   }
+}
+
+@media (min-width: 640px) and (max-width:1023px) {
+   .textmaindiv{
+    padding-top: 200px;
+   }
+}
